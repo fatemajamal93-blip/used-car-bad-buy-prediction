@@ -6,3 +6,7 @@ Thumbs.db
 *.jupyterlab-workspace
 .venv/
 venv/
+
+# Course data (not redistributed, see data/README.md)
+data/*.csv
+!data/predictions_aim.csv

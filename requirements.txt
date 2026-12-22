@@ -1,8 +1,13 @@
+# Developed with Python 3.8
 pandas
 numpy
 matplotlib
 seaborn
 scikit-learn
 imbalanced-learn
-pdpbox==0.2.1
 jupyter
+
+# The partial dependence plots in the notebook were created with pdpbox 0.2.1.
+# That version can no longer be installed on current Python versions
+# (it requires matplotlib 3.1.1). To re-run that section, use
+# sklearn.inspection.PartialDependenceDisplay instead.
